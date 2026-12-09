@@ -22,3 +22,8 @@ print("Encrypted text:", encrypted)
 
 decrypted = decrypt(encrypted, key)
 print("Decrypted text:", decrypted)
+
+'''
+OUTPUT:
+
+'''
