@@ -25,5 +25,8 @@ print("Decrypted text:", decrypted)
 
 '''
 OUTPUT:
-
+Enter plaintext: Hello
+Enter key: 6
+Encrypted text: Nkrru
+Decrypted text: Hello
 '''
