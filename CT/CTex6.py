@@ -30,4 +30,13 @@ cbc_plain = unpad(cbc_decrypt.decrypt(cbc_encrypted), 16)
 
 print("CBC Decrypted:", cbc_plain.decode())
 
+'''
+OUTPUT:
+Enter plaintext: Hello
 
+ECB Encrypted: 270231285c65a26339c1c9b07c56ce4e
+ECB Decrypted: Hello
+
+CBC Encrypted: 65114b955e371dbc4bdd8a66297f5853
+CBC Decrypted: Hello
+'''
